@@ -10,4 +10,8 @@ function applyDiscount(total, percent) {
   return total - (total * percent) / 100;
 }
 
-module.exports = { cartTotal, applyDiscount };
+function hasItem(items, id) {
+  return items.find((item) => (item.id = id)) !== undefined;
+}
+
+module.exports = { cartTotal, applyDiscount, hasItem };

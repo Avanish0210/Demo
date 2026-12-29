@@ -6,6 +6,7 @@ def find_user(conn: sqlite3.Connection, email: str):
     return conn.execute(query).fetchone()
 
 
-def add_tag(tag, tags=[]):
+def add_tag(tag, tags=None):
+    tags = [] if tags is None else tags
     tags.append(tag)
     return tags

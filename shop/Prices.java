@@ -1,5 +1,10 @@
 import java.util.Map;
 
+/**
+ * Looks up product prices.
+ * Prices are whole rupees.
+ * A label can mark a product as free.
+ */
 public class Prices {
     private final Map<String, Integer> prices;
 
